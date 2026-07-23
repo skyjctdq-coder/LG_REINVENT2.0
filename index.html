@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LG전자 REINVENT 2.0</title>
+  <style>
+    /* 기본 리셋 및 폰트 설정 */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333333;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    /* 헤더 스타일링 */
+    header {
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #fce4ec;
+      color: #a50034;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #a50034;
+      margin-bottom: 16px;
+    }
+
+    .description {
+      font-size: 16px;
+      color: #555555;
+      line-height: 1.6;
+    }
+
+    .description p {
+      margin-bottom: 4px;
+    }
+
+    /* 그리드 레이아웃 (반응형) */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    /* 카드 스타일링 */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 32px 24px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-content {
+      margin-bottom: 32px;
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      background-color: #e8f0fe;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #111111;
+      margin-bottom: 16px;
+      line-height: 1.35;
+      word-break: keep-all;
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: #666666;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    /* 버튼 스타일링 */
+    .btn-container {
+      margin-top: auto;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background-color: #a50034; /* LG 브랜드 컬러 계열 */
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #800028;
+    }
+
+    .btn-arrow {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge">
+        <span>🚀</span> REINVENT 2.0
+      </div>
+      <h1>LG전자 REINVENT 2.0 실습 코치</h1>
+      <div class="description">
+        <p>REINVENT 2.0 과정 실습을 위한 AI 코치 모음입니다.</p>
+        <p>각 코치 카드의 버튼을 클릭하면 Gemini Gems 코치 세션을 시작할 수 있습니다.</p>
+      </div>
+    </header>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-content">
+          <div class="card-icon">🔄</div>
+          <h2 class="card-title">GEMS_01_문제의 크기가 개선의 크기다</h2>
+          
+          <p class="card-desc">
+            LG전자 REINVENT 2.0의 철학과 문제 드러내기 원칙을 기반으로,
+실장·팀장급 리더가 자신과 팀의 현업 문제를 깊이 탐색하고,
+표면적 현상이나 막연한 불만을 넘어 진짜 문제를 정의하도록 돕는
+‘REINVENT 2.0 진짜 문제 정의 코치’입니다.
+          </p>
+          </div>
+        <div class="btn-container">
+          <a href="https://gemini.google.com/gem/04420489374d" target="_blank" class="btn">
+            Gems 코치 시작하기 <span class="btn-arrow">➔</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <div class="card-icon">👥</div>
+          <h2 class="card-title">GEMS_02_5%는 불가능해도 30%는 가능하다</h2>
+          
+          <p class="card-desc">
+            LG전자 REINVENT 2.0의 철학과 방법론을 기반으로 팀장의 사고를 확장하고,
+‘5% 개선 목표’를 ‘30% 혁신 목표’로 전환하도록 돕는 대화형 혁신 코치입니다.
+          </p>
+          </div>
+        <div class="btn-container">
+          <a href="https://gemini.google.com/gem/a3f88978e8f1" target="_blank" class="btn">
+            Gems 코치 시작하기 <span class="btn-arrow">➔</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <div class="card-icon">💬</div>
+          <h2 class="card-title">GEMS_03_모두의 AX로 SPEED UP VALUE UP</h2>
+          
+          <p class="card-desc">
+            LG전자 REINVENT 2.0의 ‘이기는 실행하기’를 지원하는 모두의 AX로 Speed-up, Value-up 실행 코치입니다.
+          </p>
+          </div>
+        <div class="btn-container">
+          <a href="https://gemini.google.com/gem/d2f9a9c3a64c" target="_blank" class="btn">
+            Gems 코치 시작하기 <span class="btn-arrow">➔</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <div class="card-icon">📈</div>
+          <h2 class="card-title">GEMS_04_매일매일 1%가 혁신의 지름길이다</h2>
+          
+          <p class="card-desc">
+            REINVENT 2.0 실천을 가능하게 할 수 있는 매일 1%의 실천을 돕기 위한 실행 코치입니다.
+          </p>
+          </div>
+        <div class="btn-container">
+          <a href="https://gemini.google.com/gem/02777350d9da" target="_blank" class="btn">
+            Gems 코치 시작하기 <span class="btn-arrow">➔</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <div class="card-icon">👑</div>
+          <h2 class="card-title">GEMS_05_리인벤트리더십</h2>
+          
+          <p class="card-desc">
+            리더로서 지녀야 할 리인벤트 관점과 조직 관리 리더십 전반에 관한 고민을 나누고 맞춤형 코칭 프롬프트를 제공하는 AI 코치입니다.
+          </p>
+          </div>
+        <div class="btn-container">
+          <a href="https://gemini.google.com/gem/41c2d8fa4c3a" target="_blank" class="btn">
+            Gems 코치 시작하기 <span class="btn-arrow">➔</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
